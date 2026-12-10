@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 174" role="img" aria-labelledby="title description">
-<title id="title">Coding activity: 2025-12-10 to 2026-12-09</title>
+<title id="title">Coding activity: 2025-12-11 to 2026-12-10</title>
 <desc id="description">Daily coding time in Asia/Shanghai for 365 dates. Levels: Zero or no data; More than 0, under 2 hours; 2 to under 4 hours; 4 to under 6 hours; 6 to under 8 hours; 8 to under 10 hours; 10 to under 12 hours; 12 or more hours. Each date has a time label.</desc>
 <style>
 @media (prefers-color-scheme: dark) {
@@ -16,9 +16,8 @@
 </style>
 <g font-family="system-ui,sans-serif" font-size="10" fill="#24292f">
 <text x="12" y="62">Mon</text><text x="12" y="88">Wed</text><text x="12" y="114">Fri</text>
-<rect class="level-0" data-date="2025-12-10" x="44" y="79" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-10: 0 secs</title></rect>
-<text x="44" y="30">Dec</text>
 <rect class="level-1" data-date="2025-12-11" x="44" y="92" width="10" height="10" rx="2" fill="#d3f5d8"><title>2025-12-11: 1 hrs 48 mins</title></rect>
+<text x="44" y="30">Dec</text>
 <rect class="level-0" data-date="2025-12-12" x="44" y="105" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-12: 0 secs</title></rect>
 <rect class="level-0" data-date="2025-12-13" x="44" y="118" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-13: 0 secs</title></rect>
 <rect class="level-0" data-date="2025-12-14" x="57" y="40" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-14: 0 secs</title></rect>
@@ -393,6 +392,7 @@
 <rect class="level-2" data-date="2026-12-06" x="720" y="40" width="10" height="10" rx="2" fill="#a9eab6"><title>2026-12-06: 2 hrs 16 mins</title></rect>
 <rect class="level-5" data-date="2026-12-07" x="720" y="53" width="10" height="10" rx="2" fill="#39b563"><title>2026-12-07: 8 hrs 42 mins</title></rect>
 <rect class="level-6" data-date="2026-12-08" x="720" y="66" width="10" height="10" rx="2" fill="#29954d"><title>2026-12-08: 10 hrs 0 mins</title></rect>
-<rect class="level-1" data-date="2026-12-09" x="720" y="79" width="10" height="10" rx="2" fill="#d3f5d8"><title>2026-12-09: 1 hrs 44 mins</title></rect>
+<rect class="level-5" data-date="2026-12-09" x="720" y="79" width="10" height="10" rx="2" fill="#39b563"><title>2026-12-09: 8 hrs 12 mins</title></rect>
+<rect class="level-3" data-date="2026-12-10" x="720" y="92" width="10" height="10" rx="2" fill="#7edb96"><title>2026-12-10: 5 hrs 45 mins</title></rect>
 <text x="565" y="157">Less</text><rect class="level-0" x="595" y="148" width="10" height="10" rx="2" fill="#ebedf0"><title>Zero or no data</title></rect><rect class="level-1" x="608" y="148" width="10" height="10" rx="2" fill="#d3f5d8"><title>More than 0, under 2 hours</title></rect><rect class="level-2" x="621" y="148" width="10" height="10" rx="2" fill="#a9eab6"><title>2 to under 4 hours</title></rect><rect class="level-3" x="634" y="148" width="10" height="10" rx="2" fill="#7edb96"><title>4 to under 6 hours</title></rect><rect class="level-4" x="647" y="148" width="10" height="10" rx="2" fill="#55c97a"><title>6 to under 8 hours</title></rect><rect class="level-5" x="660" y="148" width="10" height="10" rx="2" fill="#39b563"><title>8 to under 10 hours</title></rect><rect class="level-6" x="673" y="148" width="10" height="10" rx="2" fill="#29954d"><title>10 to under 12 hours</title></rect><rect class="level-7" x="686" y="148" width="10" height="10" rx="2" fill="#216e39"><title>12 or more hours</title></rect><text x="704" y="157">More</text>
 </g></svg>
